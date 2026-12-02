@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**Romulogitbr/Romulogitbr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+👨‍💻 Junior Full Stack Developer
+Building | Learning | Improving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Passionate about technology and software development. Always learning, creating projects and improving my skills.
+
+</div>
+
+🛠️ Tech Stack
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,git,github,vscode&theme=dark"/>
+
+</div>
+
+<br>
+<br>
+
+👨‍💻 About Me
+I'm Fael, a Junior Full Stack Developer passionate about technology and innovation. I'm committed to developing meaningful projects and creating solutions through programming that can help people and make a positive impact on their lives. Always learning, improving, and turning ideas into reality. 🚀
+
+📊 GitHub Stats
+
+<div align="center">
+
+"Code. Learn. Evolve. Repeat." 🚀
+
+</div>
