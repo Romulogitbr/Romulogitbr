@@ -20,7 +20,7 @@ Passionate about technology and software development. Always learning, creating 
 <br>
 
 👨‍💻 About Me
-I'm Fael, a Junior Full Stack Developer passionate about technology and innovation. I'm committed to developing meaningful projects and creating solutions through programming that can help people and make a positive impact on their lives. Always learning, improving, and turning ideas into reality. 🚀
+I'm a Junior Full Stack Developer passionate about technology and innovation. I'm committed to developing meaningful projects and creating solutions through programming that can help people and make a positive impact on their lives. Always learning, improving, and turning ideas into reality. 🚀
 
 📊 GitHub Stats
 
